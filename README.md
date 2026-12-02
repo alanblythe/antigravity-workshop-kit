@@ -1,5 +1,10 @@
 # Antigravity Workshop Kit
 
+> [!IMPORTANT]
+> Accurate as of 12/1/2026.
+>
+> **Disclaimer:** I work for Google, but this is a personal open-source repository licensed under [Apache-2.0](LICENSE). This is not an officially supported Google product, and it is provided as-is without warranty.
+
 > A modular CLI toolkit, templating engine, and agent skill for generating, verifying, and publishing customized Antigravity Google Cloud setup guides, rate limit guardrails, IAM configurations, and PDF assets for customer workshops.
 
 ---
